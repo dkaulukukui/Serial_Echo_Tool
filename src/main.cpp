@@ -10,10 +10,8 @@
  * - USB Serial: Built-in USB connection
  */
 
-#define ADAFRUIT_FEATHER_NRF52840_EXPRESS
-
 #include <Arduino.h>
-#include <Adafruit_TinyUSB.h>
+//#include <Adafruit_TinyUSB.h>
 
 // Buffer for serial data
 #define BUFFER_SIZE 256
@@ -61,7 +59,7 @@ void loop() {
   
   // Optional: Echo data from USB Serial back to Serial1
   // Uncomment the following block if you want bidirectional echo
-  /*
+  
   if (Serial.available()) {
     int bytesRead = 0;
     
@@ -74,5 +72,5 @@ void loop() {
       Serial1.write(buffer, bytesRead);
     }
   }
-  */
+  
 }
